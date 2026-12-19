@@ -1,0 +1,3 @@
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+body{display:grid;place-items:center;height:100vh;height:100dvh;touch-action:manipulation;cursor:pointer}
+#cv{display:block;background:#000}
